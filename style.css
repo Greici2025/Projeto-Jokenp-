@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-image: url('image.jpg/Rock-Paper-Scissors-Lizard-Spock-01.jpg');
+    background-position: unset;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+.container {
+    padding: 20px;
+    background-color: #ad9de7;
+    color: #ffff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.buttons {
+    margin: 30px 5px;
+    display: flex;
+    gap: 30px;
+}
+
+button {
+    padding: 5px;
+    font-size: 50px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: opacity 0.5s ease-in-out;
+}
+
+button:hover {
+    opacity: 0.5;
+}
+
+#rock {
+    background-color: #d9d934;
+}
+
+#paper {
+    background-color: #41bfdf;
+}
+
+#scissors {
+    background-color: #d668cd;
+}
+
+#lizer {
+    background-color: #abe7b0;
+}
+
+#Spock {
+    background-color: #8a59e6;
+}
+
+p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.result {
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-top: 10px;
+
+}
+
+.human-score span {
+    color: #06679f
+}
+
+.machine-score span {
+    color: rgb(190, 29, 21)
+}
+
+@media screen and (max-width: 544px) {
+    .container {
+        border-radius: 10px;
+        margin: 0 auto;
+        padding: 10%;
+
+    }
+
+    .buttons {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin: 0 auto;
+        gap: 15px;
+    }
+
+
+    .human-score span {
+        text-align: center;
+    }
+
+    .machine-score span {
+        text-align: center;
+    }
+
+    .result {
+        margin-top: 15px;
+    }
+
+    p {
+        text-align: center;
+    }
+
+    h1 {
+         text-align: center;
+         margin: 10px;  
+    }
+
+    body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    }
+}
